@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fortune Obe — Software Engineer</title>
+<meta name="description" content="Fortune Obe builds offline-first, device-to-device software: Android, desktop and web apps that keep working when the internet doesn't.">
+<meta property="og:title" content="Fortune Obe — Software Engineer">
+<meta property="og:description" content="Android, desktop and web apps that talk to each other — even when the internet doesn't.">
+<meta property="og:image" content="assets/network.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0f'/%3E%3Ccircle cx='9' cy='22' r='3' fill='%23c8ff3d'/%3E%3Ccircle cx='23' cy='10' r='3' fill='%23c8ff3d'/%3E%3Cpath d='M9 22 23 10' stroke='%23c8ff3d' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#top" class="mark" aria-label="Fortune Obe, home"><span class="dot"></span>FO</a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#clients">Clients</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="mesh" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow mono"><span class="pulse"></span> Fortune Obe · Software engineer · Nigeria</p>
+      <h1>I build apps that talk to each other<span class="accent"> — even when the internet doesn't.</span></h1>
+      <p class="lede">Android, desktop and web. Offline mesh messaging, phones that play in perfect sync, a PC you can drive from your pocket — and the websites that clients run their organisations on.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">See the work <span aria-hidden="true">↓</span></a>
+        <a href="https://github.com/Forinite" class="btn btn-ghost" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+    <ul class="ticker mono" aria-label="Areas">
+      <li>Kotlin</li><li>Jetpack Compose</li><li>Compose Desktop</li><li>TypeScript</li><li>Next.js</li><li>React</li><li>Python</li><li>Supabase</li><li>WebRTC</li><li>WebAssembly</li><li>GitHub Actions</li>
+      <li aria-hidden="true">Kotlin</li><li aria-hidden="true">Jetpack Compose</li><li aria-hidden="true">Compose Desktop</li><li aria-hidden="true">TypeScript</li><li aria-hidden="true">Next.js</li><li aria-hidden="true">React</li><li aria-hidden="true">Python</li><li aria-hidden="true">Supabase</li><li aria-hidden="true">WebRTC</li><li aria-hidden="true">WebAssembly</li><li aria-hidden="true">GitHub Actions</li>
+    </ul>
+  </section>
+
+  <!-- ============ FEATURED ============ -->
+  <section id="work" class="section">
+    <div class="section-head reveal">
+      <p class="mono kicker">01 — Selected work</p>
+      <h2>Things I've shipped</h2>
+    </div>
+
+    <!-- Network -->
+    <article class="feature reveal">
+      <div class="feature-media shot">
+        <img src="assets/network.png" alt="The Network desktop app's Extras page: high speed transfer, calls, media group, share by camera, video editor, animation and background remover." loading="lazy">
+      </div>
+      <div class="feature-body">
+        <p class="mono tag">Flagship · Android + Windows/macOS/Linux</p>
+        <h3>Network</h3>
+        <p class="pitch">A messenger that doesn't need the internet. Phones and PCs find each other over Wi-Fi, hotspots or Bluetooth and relay messages for one another, so a whole room stays connected with no signal at all.</p>
+        <ul class="points">
+          <li><b>Calls through other people's devices</b> — reach anyone in range, directly or hop by hop.</li>
+          <li><b>High-speed transfer, media groups, phone-screen mirroring</b> and share-by-QR.</li>
+          <li><b>A built-in studio</b>: video editor, frame-by-frame animation and on-device background removal.</li>
+          <li><b>Video downloader</b> that installs its own tools on first use and repairs itself when sites change.</li>
+        </ul>
+        <p class="stack mono">Kotlin · Jetpack Compose · Compose Desktop · Python · JavaScript</p>
+        <a class="link" href="https://github.com/Forinite/network" target="_blank" rel="noopener">Source ↗</a>
+      </div>
+    </article>
+
+    <!-- NIHUB -->
+    <article class="feature flip reveal">
+      <div class="feature-media shot browser">
+        <div class="chrome"><i></i><i></i><i></i><span class="mono">nihub-v2.vercel.app</span></div>
+        <img src="assets/nihub.png" alt="NIHUB homepage: 'We give clarity to ideas', the innovation hub of the Federal University of Technology, Minna." loading="lazy">
+      </div>
+      <div class="feature-body">
+        <p class="mono tag">Web · University innovation hub</p>
+        <h3>NIHUB — FUT Minna</h3>
+        <p class="pitch">The website of the Federal University of Technology, Minna's innovation hub: communities, services, events and trainings, with a countdown to its flagship Tech Week.</p>
+        <ul class="points">
+          <li><b>Server-rendered pages</b> reading editorial content straight from Supabase.</li>
+          <li><b>An admin CMS</b> behind an allow-listed Supabase Auth login, so the hub's staff edit the site themselves.</li>
+        </ul>
+        <p class="stack mono">Next.js · TypeScript · Supabase · Postgres</p>
+        <div class="links"><a class="link" href="https://nihub-v2.vercel.app" target="_blank" rel="noopener">Live site ↗</a><a class="link" href="https://github.com/Forinite/nihub_v2" target="_blank" rel="noopener">Source ↗</a></div>
+      </div>
+    </article>
+
+    <!-- grid of strong projects -->
+    <div class="grid">
+      <article class="card reveal">
+        <div class="card-media term" aria-hidden="true">
+          <pre class="mono"><span class="c">$</span> phone → pair pcp1.8F2K…
+<span class="ok">✓</span> connected · <span class="c">LAN</span>
+<span class="c">›</span> screenshot
+<span class="c">›</span> mouse 50%,40% · click
+<span class="c">›</span> type "hello from my phone"
+<span class="ai">AI ⟶ MCP ⟶ PC</span></pre>
+        </div>
+        <p class="mono tag">Windows + Android · AI</p>
+        <h3>PC Pilot</h3>
+        <p>Drive your PC from your phone: screen, mouse, keyboard, files, git pushes and zip deploys. The AI edition exposes the same controls to AI assistants as an MCP server, with per-action permission levels the owner controls.</p>
+        <p class="stack mono">Python · Kotlin · MCP</p>
+        <a class="link" href="https://github.com/Forinite/pc-mobile" target="_blank" rel="noopener">Source ↗</a>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media wave" aria-hidden="true">
+          <div class="lanes"><span></span><span></span><span></span><span></span></div>
+          <p class="mono sync">Δ ≈ 0.5 ms</p>
+        </div>
+        <p class="mono tag">Android · Realtime audio</p>
+        <h3>SyncPlay</h3>
+        <p>One phone plays; every joined phone plays the same moment, like speakers of one system. Tested against simulated clock drift, speaker latency and Wi-Fi jitter, devices stayed within about 0.5 ms — echo starts around 10–20 ms. Works on a hotspot with no internet.</p>
+        <p class="stack mono">Kotlin · clock sync · Android audio</p>
+        <a class="link" href="https://github.com/Forinite/syncplay" target="_blank" rel="noopener">Source ↗</a>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media board" aria-hidden="true"><div id="chess"></div></div>
+        <p class="mono tag">Web · Game</p>
+        <h3>Paper Chess</h3>
+        <p>Stockfish 19 compiled to WebAssembly in a Web Worker, a dependency-free React board, shared live boards with spectators, and two original variants: blind <i>Premove Chess</i> and <i>Trap Door Chess</i>, where the board shrinks.</p>
+        <p class="stack mono">React · WebAssembly · Web Workers</p>
+        <a class="link" href="https://github.com/Forinite/FortuneChess" target="_blank" rel="noopener">Source ↗</a>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media frames" aria-hidden="true">
+          <div class="strip"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <p class="mono tag">Windows · macOS · Linux · Android · iOS</p>
+        <h3>FlipBClip</h3>
+        <p>A frame-by-frame drawing and animation studio. One codebase ships installers for every desktop and Android, with an iPhone/iPad project included — built and released by CI on every tag.</p>
+        <p class="stack mono">TypeScript · Java · Swift · CI releases</p>
+        <a class="link" href="https://github.com/Forinite/flips" target="_blank" rel="noopener">Source ↗</a>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media lodge" aria-hidden="true">
+          <div class="lodges"><span><b></b>3 free</span><span><b></b>Full</span><span><b></b>1 free</span></div>
+        </div>
+        <p class="mono tag">Web · Marketplace</p>
+        <h3>Futminna Lodges</h3>
+        <p>Student housing for FUT Minna: browse lodges with a live "apartments available" indicator, filters, videos and prices, then show interest or book. Agents get their own portal to manage listings.</p>
+        <p class="stack mono">React · Vite · Tailwind · Supabase · Vercel</p>
+        <a class="link" href="https://github.com/Forinite/futminna-lodges" target="_blank" rel="noopener">Source ↗</a>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media voice" aria-hidden="true">
+          <p class="han">单田芳</p><p class="mono py">shàn tián fāng</p>
+        </div>
+        <p class="mono tag">Desktop + Android · Speech</p>
+        <h3>Natural TTS &amp; Mingyin</h3>
+        <p>Free neural text-to-speech with multi-voice reading, and a tool that gets Chinese names said right. Mingyin reshapes real speakers' recordings — tone, timing, voice, accent — entirely on-device: no server, account or API key.</p>
+        <p class="stack mono">Kotlin · TypeScript · audio DSP</p>
+        <div class="links"><a class="link" href="https://github.com/Forinite/natural-tts" target="_blank" rel="noopener">TTS ↗</a><a class="link" href="https://github.com/Forinite/WordEditor" target="_blank" rel="noopener">Mingyin ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CLIENTS ============ -->
+  <section id="clients" class="section">
+    <div class="section-head reveal">
+      <p class="mono kicker">02 — Client work</p>
+      <h2>Built for people who run things</h2>
+    </div>
+    <ol class="clients">
+      <li class="reveal"><span class="mono n">A</span><div><h3>Dr Obe Charity Foundation</h3><p>Donation site for medical aid to rural communities. Paystack and PayPal payments, an admin dashboard that tracks every transaction, and automatic emails.</p></div><span class="mono what">Payments · Admin</span></li>
+      <li class="reveal"><span class="mono n">B</span><div><h3>Interborders Sports Promoters</h3><p>A platform encouraging and counselling young athletes. Dynamic routes with SSR and ISR, a secured admin with invitations, rich-text articles, inline editing and a contact form with a custom date picker.</p></div><span class="mono what">Next.js · CMS</span></li>
+      <li class="reveal"><span class="mono n">C</span><div><h3>Ech'ija Cultural Festival</h3><p>My first paying client: the festival's website on Next.js with a Sanity CMS, launched on its own custom domain.</p></div><span class="mono what">Next.js · Sanity</span></li>
+      <li class="reveal"><span class="mono n">D</span><div><h3>Payfrica</h3><p>Front end for a Web3 product that turns Sui tokens into Naira, built from the team's Figma designs.</p></div><span class="mono what">React · Web3</span></li>
+    </ol>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section about">
+    <div class="section-head reveal">
+      <p class="mono kicker">03 — About</p>
+      <h2>Hi, I'm Fortune.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I started out building websites for clients in Nigeria and kept going down the stack: from React front ends to Supabase back ends, then to native Android, desktop apps and the networking underneath them.</p>
+        <p>What I enjoy most is making devices cooperate with no one in the middle — phones relaying each other's messages, speakers locked to the same millisecond, a laptop answering to a phone across the room. I ship with CI from day one, so every project builds its own installers.</p>
+        <p>Off the keyboard I'm a chess player and an animator, which is why a chess engine, an animation studio and a lip-sync helper all live in my repos.</p>
+      </div>
+      <dl class="facts reveal">
+        <div><dt class="mono">Based in</dt><dd>Nigeria · UTC+1</dd></div>
+        <div><dt class="mono">Builds</dt><dd>Android · Desktop · Web</dd></div>
+        <div><dt class="mono">Public repos</dt><dd>64 on GitHub</dd></div>
+        <div><dt class="mono">Open to</dt><dd>Freelance projects</dd></div>
+      </dl>
+    </div>
+    <div class="stack-grid reveal">
+      <div><h4 class="mono">Mobile &amp; desktop</h4><p>Kotlin, Jetpack Compose, Compose Desktop, Android services, Bluetooth &amp; local-network apps, Python desktop apps</p></div>
+      <div><h4 class="mono">Web</h4><p>TypeScript, React, Next.js (SSR/ISR), Vite, Tailwind, GSAP, Three.js</p></div>
+      <div><h4 class="mono">Backend &amp; realtime</h4><p>Supabase, Postgres &amp; RLS, Realtime, WebRTC, Paystack, PayPal, Sanity</p></div>
+      <div><h4 class="mono">Shipping</h4><p>GitHub Actions builds &amp; releases, Vercel, Render, WebAssembly, MCP servers</p></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact reveal">
+    <p class="mono kicker">04 — Contact</p>
+    <h2>Have something that needs to just work?</h2>
+    <p class="lede">I take on web builds, Android and desktop apps, and anything that has to run offline or across devices.</p>
+    <div class="contact-links">
+      <a class="btn btn-primary" href="mailto:obefortune2@gmail.com">obefortune2@gmail.com</a>
+      <a class="btn btn-ghost" href="https://github.com/Forinite" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="https://x.com/Fortune644207" target="_blank" rel="noopener">X ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot mono">
+  <span>© <span id="yr"></span> Fortune Obe</span>
+  <span>Hand-built: HTML, CSS and a little JavaScript — no framework.</span>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
